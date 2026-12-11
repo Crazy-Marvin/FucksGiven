@@ -1,0 +1,6 @@
+- 🧹 对谷歌穿戴设备系统(WearOS)进行了优化
+
+对所有建设者与翻译者致以最崇高的敬意😘
+
+欢迎在https://github.com/Crazy-Marvin/FucksGiven/ 提交issues与修改
+或在https://hosted.weblate.org/engage/fucks-given/. 🚀提交翻译

@@ -1,0 +1,12 @@
+- 🖋️ 现在可以编辑现有条目了 (#98)
+- 📅 新条目的默认日期是今天 (#97)Removed QUERY_ALL_PACKAGES permission because it is not needed (anymore)
+-🚨 已移除QUERY_ALL_PACKAGEES 权限，因为该权限已不再需要 (#94)
+- 🕶️ 美化了深色模式 (#95)
+- 🐛 修复了一些bug
+- ⚙️ 更新了一些依赖
+- 🗺️ 更新了一些翻译
+
+对所有项目建设者和翻译者致以最崇高的敬意😘
+部分用户遇到了程序崩溃的问题 (#99 and #100)。请在评论中告知此次更新是否解决了该问题 🙏。
+欢迎在https://github.com/Crazy-Marvin/FucksGiven/ 提交issues与修改
+或在https://hosted.weblate.org/engage/fucks-given/. 🚀提交翻译
