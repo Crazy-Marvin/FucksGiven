@@ -1,0 +1,8 @@
+- 🖕 添加滑动以复制或删除的功能
+- 🎨 增强一些用户体验
+- 🐛 修复了一些bug
+- ⚙️ 更新了一些依赖
+
+对所有建设者与翻译者致以最崇高的敬意😘
+欢迎在https://github.com/Crazy-Marvin/FucksGiven/ 提交issues与修改
+或在https://hosted.weblate.org/engage/fucks-given/. 🚀提交翻译

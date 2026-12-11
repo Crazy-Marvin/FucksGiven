@@ -1,0 +1,8 @@
+- 🐛 修复一些bug 
+- ⚙️ 更新依赖 
+- 🗺️ 更新翻译 
+
+对所有建设者与翻译者致以最崇高的敬意😘 
+
+欢迎在https://github.com/Crazy-Marvin/FucksGiven/ 提交issues与修改 
+或在https://hosted.weblate.org/engage/fucks-given/. 🚀提交翻译

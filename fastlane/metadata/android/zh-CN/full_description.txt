@@ -1,0 +1,7 @@
+Fucks Given 让你随时掌握那些在乎的事物。每当遇到令你无端操心的事情，只需轻点一下，将其记录下来。此应用会生成一张有关「你关注过多少无关紧要的屁事」的图表，这样你就可以努力做到完全不在乎。
+
+Fucks Given 可让你备份自己的数据，还有一个可跟随系统切换的漂亮夜间模式。甚至可以运行在智能手表上。
+
+主题网页: <a href="https://www.crazymarvin.com/fucks-given">https://www.crazymarvin.com/fucks-given</a>
+翻译 Fucks Given: <a href="https://hosted.weblate.org/engage/fucksgiven/">https://hosted.weblate.org/engage/fucks-given/</a> 
+查看源代码: <a href="https://github.com/Crazy-Marvin/FucksGiven">https://github.com/Crazy-Marvin/FucksGiven</a>
