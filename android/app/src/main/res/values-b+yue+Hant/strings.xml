@@ -94,4 +94,9 @@
     <string name="theme_dark">黑眼睛</string>
     <string name="theme_follow_system">跟大路</string>
     <string name="translate">幫手翻譯</string>
+    <string name="enter_password">輸入密碼</string>
+    <string name="clear_password">清除密碼</string>
+    <string name="confirm_password">確認密碼</string>
+    <string name="password_did_not_match">密碼不一致</string>
+    <string name="set_password">設定密碼</string>
 </resources>

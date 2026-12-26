@@ -91,7 +91,7 @@
     <string name="f">五</string>
     <string name="s">六</string>
     <string name="app_name">Fucks Given</string>
-    <string name="no_fucks">没有 Fucks Given</string>
+    <string name="no_fucks">没有在乎的屁事</string>
     <string name="average_fucks">平均 Fucks Given</string>
     <string name="translate">翻译</string>
     <string name="enter_password">输入密码</string>
@@ -113,4 +113,9 @@
     <string name="protection_disabled_success">已禁用软件保护。</string>
     <string name="widget_locked">小部件已锁定</string>
     <string name="biometric_auth_btn_label">指纹认证</string>
+    <string name="fuck_deleted">此Fuck已删除</string>
+    <string name="fuck_dupplicated">此Fuck已复制</string>
+    <string name="duplicate">复制此Fuck</string>
+    <string name="remove_item">移除此Fuck</string>
+    <string name="undo">撤销</string>
 </resources>
